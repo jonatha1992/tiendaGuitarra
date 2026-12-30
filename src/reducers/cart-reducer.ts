@@ -1,5 +1,5 @@
-import { db } from "../data/db";
-import { CartItem, Guitar } from "../types/Index";
+import { db } from "../data/db.ts";
+import type { CartItem, Guitar } from "../types/Index";
 
 export type CartState = {
     data: Guitar[];
