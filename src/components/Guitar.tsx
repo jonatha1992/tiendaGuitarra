@@ -1,5 +1,5 @@
 import { Dispatch } from "react";
-import { Guitar } from "../types/Index";
+import type { Guitar } from "../types/Index";
 import { CartActions } from "../reducers/cart-reducer";
 
 type GuitarProps = {
